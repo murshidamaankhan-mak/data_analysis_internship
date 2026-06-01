@@ -103,6 +103,7 @@ The project follows a structured machine learning pipeline:
 ## 📈 Key Insights & Results
 * The model successfully predicts housing prices with a high degree of variance explanation (high $R^2$ score), proving the selected features are strong economic indicators.
 * The scatter plot visualization demonstrates a tight clustering along the line of best fit, confirming the model's reliability on unseen test data.
+* <img width="854" height="680" alt="Image" src="https://github.com/user-attachments/assets/24201871-19ab-4bd4-9de6-9923c5dc1939" />
 
 ## 🚀 How to Run the Project
 1. Clone this repository to your local machine.
