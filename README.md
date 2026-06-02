@@ -140,9 +140,10 @@ The dashboard is designed for high-level executive scanning and deep-dive analys
 1. **Revenue vs. Target:** The company successfully generated $14.91M in revenue, significantly outperforming the initial target sales benchmark.
 2. **Regional Growth:** The Central and East regions are leading the company in Year-over-Year growth, indicating strong market penetration in those areas.
 3. **Consistent Margins:** The electronics product line maintains a highly consistent profit margin, averaging 35% across the board.
+4. 
 
-4. # SENTIMENT ANALYSIS (TASK 4)
-5. ## 📌 Project Overview
+  # SENTIMENT ANALYSIS (TASK 4)
+ ## 📌 Project Overview
 This project was completed as part of the CodTech IT Solutions Internship program. The objective of **Task 4** is to perform **Sentiment Analysis** on textual data using **Natural Language Processing (NLP)** techniques to classify public perception and extract meaningful business conclusions.
 
 ---
