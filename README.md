@@ -140,7 +140,7 @@ The dashboard is designed for high-level executive scanning and deep-dive analys
 1. **Revenue vs. Target:** The company successfully generated $14.91M in revenue, significantly outperforming the initial target sales benchmark.
 2. **Regional Growth:** The Central and East regions are leading the company in Year-over-Year growth, indicating strong market penetration in those areas.
 3. **Consistent Margins:** The electronics product line maintains a highly consistent profit margin, averaging 35% across the board.
-4. 
+ 
 
   # SENTIMENT ANALYSIS (TASK 4)
  ## 📌 Project Overview
