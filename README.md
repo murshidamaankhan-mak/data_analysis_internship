@@ -181,6 +181,7 @@ Raw text data contains noise that can confuse an NLP model. The following prepro
     *   **Positive:** Polarity > 0
     *   **Negative:** Polarity < 0
     *   **Neutral:** Polarity = 0
+       <img width="875" height="605" alt="Image" src="https://github.com/user-attachments/assets/19615dff-7b8c-420b-8cce-a14bc156dcaf" />
 
 ### 3. Data Visualization
 *   Aggregated categorical distributions using `seaborn.countplot()`.
