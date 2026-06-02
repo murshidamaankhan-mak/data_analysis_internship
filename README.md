@@ -140,3 +140,65 @@ The dashboard is designed for high-level executive scanning and deep-dive analys
 1. **Revenue vs. Target:** The company successfully generated $14.91M in revenue, significantly outperforming the initial target sales benchmark.
 2. **Regional Growth:** The Central and East regions are leading the company in Year-over-Year growth, indicating strong market penetration in those areas.
 3. **Consistent Margins:** The electronics product line maintains a highly consistent profit margin, averaging 35% across the board.
+
+4. # SENTIMENT ANALYSIS (TASK 4)
+5. ## 📌 Project Overview
+This project was completed as part of the CodTech IT Solutions Internship program. The objective of **Task 4** is to perform **Sentiment Analysis** on textual data using **Natural Language Processing (NLP)** techniques to classify public perception and extract meaningful business conclusions.
+
+---
+
+## 📋 Task Description (From Instructions)
+As outlined in the official task requirements (`image_a90ca2.jpg`):
+*   **Objective:** Perform sentiment analysis on textual data (e.g., tweets, reviews) using Natural Language Processing (NLP) techniques.
+*   **Deliverable:** A fully functional Python notebook showcasing **Data Preprocessing**, **Model Implementation**, and **Actionable Insights**.
+
+---
+
+## 🛠️ Tech Stack & Libraries Used
+*   **Language:** Python 3
+*   **Environment:** Google Colab / Jupyter Notebook
+*   **Data Manipulation:** Pandas
+*   **Natural Language Processing:** TextBlob, String
+*   **Data Visualization:** Matplotlib, Seaborn
+
+---
+
+## 📊 Dataset Description
+The model analyzes an internal dataset consisting of **Customer Product Reviews**. The dataset captures the raw human feedback across various electronics products, covering parameters like product quality, customer service, performance, and shipping speeds.
+
+---
+
+## 🔄 Project Workflow
+
+### 1. Data Preprocessing (Text Cleaning)
+Raw text data contains noise that can confuse an NLP model. The following preprocessing steps were applied to clean the dataset:
+*   **Lowercasing:** Standardized all text to lowercase format to ensure uniform word matching.
+*   **Punctuation Removal:** Stripped out special characters and punctuation marks (e.g., `!`, `.`, `,`) using Python's built-in string manipulation to isolate core keywords.
+
+### 2. Model Implementation
+*   Utilized the **TextBlob** lexicon-based NLP framework to compute the polarity scores of individual text strings.
+*   Classified text into three distinct emotional categories based on the polarity score:
+    *   **Positive:** Polarity > 0
+    *   **Negative:** Polarity < 0
+    *   **Neutral:** Polarity = 0
+
+### 3. Data Visualization
+*   Aggregated categorical distributions using `seaborn.countplot()`.
+*   Generated a clean bar graph visually summarizing the ratio of positive, negative, and neutral customer feedback.
+
+---
+
+## 💡 Actionable Insights
+
+Based on the final execution of the notebook, the following core conclusions were identified:
+1.  **Positive Dominance:** 50% of the customer sample expressed highly positive sentiments, focusing praise heavily on fast delivery speeds and outstanding product build quality.
+2.  **Critical Weaknesses:** Negative sentiments (30%) are strictly tied to operational flaws—specifically hardware failure (broken arrivals) and poor customer service responsiveness.
+3.  **Neutral Baseline:** 20% of users view the products as functional but unremarkable, indicating room for product development to convert average buyers into brand promoters.
+
+---
+
+## 🚀 How to Run the Notebook
+1. Copy the code from the repository script.
+2. Paste it into a cell inside **Google Colab** or **Jupyter Notebook**.
+3. Install the required NLP dependency if needed: `pip install textblob`
+4. Run the notebook cell to view data transformation tables and the final generated visualization.
